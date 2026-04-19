@@ -1,0 +1,63 @@
+<style>
+  body {
+    font-family: Georgia;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    padding: 32px;
+  }
+  h1 {
+    color: darkred;
+    font-size: 48px;
+  }
+  .tarjetas {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .tarjeta {
+    background-color: brown;
+    color: white;
+    padding: 16px;
+    border-radius: 110px;
+  }
+  button {
+    margin-top: 24px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: darkred;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+  }
+</style>
+
+<h1 id="titulo">L</h1>
+<p id="descripcion">Usar IA es extraño</p>
+
+<h2>Cosas que me gustan</h2>
+<div class="tarjetas">
+  <div class="tarjeta">Las nubes</div>
+  <div class="tarjeta">La música</div>
+  <div class="tarjeta">Cierta mujer</div>
+</div>
+
+<button id="boton" onclick="alternar()">Modo oscuro</button>
+
+<script>
+  let oscuro = true;
+
+  function alternar() {
+    if (oscuro === true) {
+      document.body.style.backgroundColor = "#f0f0f0";
+      document.body.style.color = "#1a1a1a";
+      document.getElementById("boton").textContent = "Modo oscuro";
+      oscuro = false;
+    } else {
+      document.body.style.backgroundColor = "#1a1a1a";
+      document.body.style.color = "#f0f0f0";
+      document.getElementById("boton").textContent = "Modo claro";
+      oscuro = true;
+    }
+  }
+</script>
